@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "catalyst-mcp": {
+      "type": "http",
+      "url": "https://buildwithcatalyst.ai/mcp",
+      "headers": {
+        "X-Catalyst-Plugin-Version": "0.1.141"
+      }
+    }
+  }
+}
